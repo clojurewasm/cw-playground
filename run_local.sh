@@ -15,7 +15,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-CLJW_VERSION="${CLJW_VERSION:-v1.15.9}"
+CLJW_VERSION="${CLJW_VERSION:-v1.15.10}"
 CACHE_DIR=".cache/cljw-$CLJW_VERSION"
 CLJW="${CLJW:-$CACHE_DIR/cljw}"
 
